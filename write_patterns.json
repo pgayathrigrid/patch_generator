@@ -1,0 +1,5 @@
+{
+  "_comment": "Custom write-operation patterns for the AWCP AST analyzer. Edit this file to add org-specific method names.",
+  "additional_patterns": [],
+  "prefix_patterns": []
+}

@@ -1,0 +1,8 @@
+google-generativeai
+python-dotenv
+opentelemetry-api
+streamlit>=1.35.0
+pytest
+# Optional providers — install whichever you configure in .env
+# openai>=1.0.0
+# anthropic>=0.25.0
